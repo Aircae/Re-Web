@@ -1,0 +1,17 @@
+[[redirects]]
+  from = "/Download/*"
+  to = "/Download/:splat"
+  status = 200
+  force = true
+
+[[headers]]
+  for = "/Download/*"
+  [headers.values]
+    Access-Control-Allow-Origin = "https://book.reufs.xyz"
+    Access-Control-Allow-Credentials = "true"
+
+[[headers]]
+  for = "/download/*"
+  [headers.values]
+    Access-Control-Allow-Origin = "https://book.reufs.xyz"
+    Access-Control-Allow-Credentials = "true"
