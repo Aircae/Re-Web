@@ -23,8 +23,8 @@
     "https://github.com/readium/go-toolkit#version": "(devel)",
     "identifier": "346afdcd-f3bf-4989-a2cb-dc6a9fd6b899",
     "language": "zh",
-    "modified": "2026-03-11T00:00:00Z",
-    "numberOfPages": 5414,
+    "modified": "2026-07-05T00:00:00Z",
+    "numberOfPages": 5422,
     "published": "2025-01-01T00:00:00Z",
     "publisher": "Re:UFⅡname.99",
     "title": "掉入异世界也要努力活下去"
@@ -5380,6 +5380,14 @@
     },
     {
       "href": "OEBPS/Text/chapter_1339.html",
+      "type": "application/xhtml+xml"
+    },
+    {
+      "href": "OEBPS/Text/chapter_1340.html",
+      "type": "application/xhtml+xml"
+    },
+    {
+      "href": "OEBPS/Text/chapter_1341.html",
       "type": "application/xhtml+xml"
     }
   ],
@@ -10758,6 +10766,14 @@
     {
       "href": "OEBPS/Text/chapter_1339.html",
       "title": "第778章 那逻辑，被扰"
+    },
+    {
+      "href": "OEBPS/Text/chapter_1340.html",
+      "title": "第779章 抵达庄园"
+    },
+    {
+      "href": "OEBPS/Text/chapter_1341.html",
+      "title": "第780章 恩赐or魔术"
     }
   ]
 }
