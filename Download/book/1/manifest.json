@@ -5400,18 +5400,6 @@
       "href": "OEBPS/Images/cover.jpg",
       "rel": "cover",
       "type": "image/jpeg"
-    },
-    {
-      "href": "OEBPS/Styles/fonts.css",
-      "type": "text/css"
-    },
-    {
-      "href": "OEBPS/Styles/main.css",
-      "type": "text/css"
-    },
-    {
-      "href": "OEBPS/Styles/sgc-index.css",
-      "type": "text/css"
     }
   ],
   "toc": [
